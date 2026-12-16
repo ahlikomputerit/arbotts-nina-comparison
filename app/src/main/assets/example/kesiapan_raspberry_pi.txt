@@ -1,0 +1,7 @@
+Belum tentu “sangat kuat”. Kesimpulan yang lebih tepat: Raspberry Pi 4 kemungkinan bisa menjalankan Nina INT8 untuk TTS CPU-only, tetapi model 4 GB akan cukup mepet untuk membaca satu bab penuh.
+
+Dalam uji Bab 1, saya membatasi proses TTS dengan hard limit 4 GiB RAM dan maksimum empat core, tanpa GPU. Sintesis berhasil: peak memori cgroup sekitar 3,20 GB, tanpa OOM, dan audio berdurasi 49 menit 16 detik dibuat dalam sekitar 1 menit 55 detik. Namun uji itu berjalan di sandbox ARM64, bukan di Raspberry Pi 4. Waktu prosesnya tidak bisa dianggap sebagai perkiraan untuk Pi.
+
+Raspberry Pi 4 memakai CPU quad-core Cortex-A72; spesifikasi resmi mencantumkan varian RAM hingga 4 GB dan 8 GB. Perbedaan pentingnya: batas 4 GB pada uji saya hanya mencakup proses TTS dan konversi audio, sedangkan pada Pi, sistem operasi dan program lain juga memakai RAM yang sama. Jadi Bab 1 mungkin bisa dijalankan pada Pi 4 4 GB, terutama dalam OS 64-bit yang ringan, tetapi tidak bisa saya jamin stabil; kemungkinan perlu membagi bab menjadi beberapa bagian agar penggunaan memori lebih rendah. Varian 8 GB lebih aman untuk tugas panjang.
+
+Satu catatan instalasi: pada uji saya, repo memerlukan workaround kecil karena modul cloning yang membutuhkan PyTorch ikut diimpor saat menjalankan Nina INT8. Jadi, sebelum dipakai di Pi, masalah impor opsional itu kemungkinan juga perlu dibereskan.

@@ -1,0 +1,6 @@
+{
+  "name": "ArboTTS",
+  "description": "Bilingual Indonesian & English Text-to-Speech studio with on-device ONNX Runtime synthesis, 7 voice personas, and Nina reference comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

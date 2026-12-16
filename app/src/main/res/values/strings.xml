@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ArboTTS</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_compare">Chapter &amp; Compare</string>
+    <string name="nav_models">Models</string>
+    <string name="cd_studio_banner">Acoustic studio waveform banner</string>
+    <string name="cd_empty_waveform">Idle broadcast microphone illustration</string>
+    <string name="cd_play_pause">Play or pause synthesized audio</string>
+    <string name="cd_share_wav">Share or export WAV audio</string>
+    <string name="cd_download_model">Download ONNX model weights</string>
+    <string name="cd_delete_model">Delete downloaded ONNX model</string>
+</resources>
